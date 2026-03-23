@@ -1,16 +1,33 @@
-## Hi there 👋
+# ⚔️ dr4gonCy3
 
-<!--
-**dr4gonCy3/dr4gonCy3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Cybersecurity | Offensive Security | Pentest  
 
-Here are some ideas to get you started:
+🎯 Focus: Network Security, Red Team, Pentest  
+🧠 Building tools, labs and offensive scenarios  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔥 Projects
+
+- ⚔️ Cyber Arsenal (scripts de ataque e enumeração)
+- 🧠 CTF Writeups (HTB, THM)
+- 🧬 Recon Tools
+
+---
+
+## 🧰 Tech Stack
+- Python
+- Bash
+- Linux
+- Networking
+
+---
+
+## 📊 Status
+
+- 📚 Studying: Offensive Security
+- 🧪 Building: Tools and Labs
+- 
+---
+
+⚔️ "Train hard in silence. Execute with precision."
